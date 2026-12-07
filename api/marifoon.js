@@ -15,6 +15,7 @@ const LOCATIE_SECTOR = {
   denhelder: "texel",
   denoever: "texel",
   texel: "texel",
+  kornwerderzand: "harlingen",
   harlingen: "harlingen",
   vlieland: "harlingen",
   terschelling: "harlingen",

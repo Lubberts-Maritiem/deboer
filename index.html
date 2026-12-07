@@ -86,7 +86,7 @@ pasThemaToe();
      nacht- en roodweergave alleen deze waarden hoeven te vervangen. */
   :root {
     --achtergrond: #eef3f5;
-    --kaart: #ffffff;
+    --kaart: rgba(255, 255, 255, 0.72);
     --tekst: #0f2a3a;
     --primair: #073b55;
     --secundair: #5d7686;
@@ -94,15 +94,15 @@ pasThemaToe();
     --schaduw: 0 1px 2px rgba(7, 59, 85, 0.06);
     --zon: #f2b705;
     --wolk: #3d7fb3;
-    --foto-opacity: 0.6;
-    --foto-filter: blur(2px) saturate(0.75) brightness(0.88);
-    --waas: linear-gradient(to bottom, rgba(238, 243, 245, 0.85) 0%, rgba(238, 243, 245, 0.55) 45%, rgba(238, 243, 245, 0.2) 100%);
+    --foto-opacity: 0.75;
+    --foto-filter: blur(2px) saturate(0.8) brightness(0.9);
+    --waas: linear-gradient(to bottom, rgba(238, 243, 245, 0.7) 0%, rgba(238, 243, 245, 0.4) 45%, rgba(238, 243, 245, 0.1) 100%);
     --knop-actief-tekst: #ffffff;
     color-scheme: light;
   }
   [data-thema="nacht"] {
     --achtergrond: #08141d;
-    --kaart: #102231;
+    --kaart: rgba(16, 34, 49, 0.72);
     --tekst: #dce7ee;
     --primair: #8cc4e6;
     --secundair: #8ba3b3;
@@ -110,9 +110,9 @@ pasThemaToe();
     --schaduw: none;
     --zon: #e8d27a;
     --wolk: #5d8fb8;
-    --foto-opacity: 0.28;
-    --foto-filter: blur(2px) saturate(0.55) brightness(0.5);
-    --waas: linear-gradient(to bottom, rgba(8, 20, 29, 0.85) 0%, rgba(8, 20, 29, 0.5) 100%);
+    --foto-opacity: 0.36;
+    --foto-filter: blur(2px) saturate(0.6) brightness(0.55);
+    --waas: linear-gradient(to bottom, rgba(8, 20, 29, 0.75) 0%, rgba(8, 20, 29, 0.4) 100%);
     --knop-actief-tekst: #08141d;
     color-scheme: dark;
   }
@@ -266,6 +266,9 @@ pasThemaToe();
     background: var(--kaart);
     border-radius: 12px;
     box-shadow: var(--schaduw);
+    /* Lichte vervaging achter de doorzichtige kaart houdt de tekst leesbaar. */
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
   }
 
   /* ---------- B. Verwachting ---------- */
@@ -407,6 +410,9 @@ pasThemaToe();
     font-size: 0.75rem;
     color: var(--secundair);
   }
+  /* Overdag staat dit regeltje los op de foto: iets donkerder, met een
+     lichte gloed, zodat het leesbaar blijft. */
+  [data-thema="dag"] .bijgewerkt { color: #3a5466; text-shadow: 0 0 6px rgba(238, 243, 245, 0.95); }
   .bijgewerkt.oud { color: #b35c00; font-weight: 600; }
   [data-thema="nacht"] .bijgewerkt.oud { color: #ffb366; }
   [data-thema="rood"] .bijgewerkt.oud { color: var(--primair); }
@@ -466,6 +472,7 @@ pasThemaToe();
       <option value="denhelder">Den Helder</option>
       <option value="denoever">Den Oever</option>
       <option value="texel">Texel</option>
+      <option value="kornwerderzand">Kornwerderzand</option>
       <option value="harlingen" selected>Harlingen</option>
       <option value="vlieland">Vlieland</option>
       <option value="terschelling">Terschelling</option>

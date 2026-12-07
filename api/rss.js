@@ -20,7 +20,7 @@
 import { createHash } from "node:crypto";
 
 const LOCATIES = [
-  "denhelder", "denoever", "texel", "harlingen", "vlieland", "terschelling",
+  "denhelder", "denoever", "texel", "kornwerderzand", "harlingen", "vlieland", "terschelling",
   "ameland", "holwerd", "schiermonnikoog", "lauwersoog", "delfzijl",
 ];
 const TIJDZONE = "Europe/Amsterdam"; // de server draait in UTC
