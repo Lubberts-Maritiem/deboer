@@ -86,7 +86,7 @@ pasThemaToe();
      nacht- en roodweergave alleen deze waarden hoeven te vervangen. */
   :root {
     --achtergrond: #eef3f5;
-    --kaart: rgba(255, 255, 255, 0.72);
+    --kaart: rgba(255, 255, 255, 0.52);
     --tekst: #0f2a3a;
     --primair: #073b55;
     --secundair: #5d7686;
@@ -102,7 +102,7 @@ pasThemaToe();
   }
   [data-thema="nacht"] {
     --achtergrond: #08141d;
-    --kaart: rgba(16, 34, 49, 0.72);
+    --kaart: rgba(16, 34, 49, 0.52);
     --tekst: #dce7ee;
     --primair: #8cc4e6;
     --secundair: #8ba3b3;
@@ -267,8 +267,8 @@ pasThemaToe();
     border-radius: 12px;
     box-shadow: var(--schaduw);
     /* Lichte vervaging achter de doorzichtige kaart houdt de tekst leesbaar. */
-    -webkit-backdrop-filter: blur(10px);
-    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
   }
 
   /* ---------- B. Verwachting ---------- */
