@@ -41,6 +41,7 @@ const LOCATIES = {
   denhelder: { label: "Den Helder", code: "denhelder.marsdiep", waddendata: "Den Helder" },
   denoever: { label: "Den Oever", code: "denoever.waddenzee.voorhaven" },
   texel: { label: "Texel", code: "texel.oudeschild" },
+  kornwerderzand: { label: "Kornwerderzand", code: "kornwerderzand.waddenzee.buitenhaven", waddendata: "Kornwerderzand" },
   harlingen: { label: "Harlingen", code: "harlingen.waddenzee", waddendata: "Harlingen" },
   vlieland: { label: "Vlieland", code: "vlieland.haven", waddendata: "Vlieland" },
   terschelling: { label: "West-Terschelling", code: "terschelling.west", waddendata: "West-Terschelling" },
